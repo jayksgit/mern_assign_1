@@ -1,0 +1,29 @@
+{
+  "name": "assignment-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server":"node ./q1/server",
+    "q1": "nodemon ./q1/server",
+    "q2": "nodemon ./q2/server",
+    "q3": "nodemon ./q3/chatbot",
+    "q4": "node ./q4/zip.js",
+    "q5": "node ./q5/extract.js",
+    "q6": "node ./q6/deleteFile.js",
+    "q7": "node ./q7/server.js",
+    "q9": "node ./q9/fileFunctions.js",
+    "q10": "node ./q10/CLI",
+    "q12": "node ./q12/task.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-static": "^0.7.11",
+    "nodemon": "^3.1.14",
+    "archiver": "^5.3.2",
+    "extract-zip": "^2.0.1"
+  }
+}
